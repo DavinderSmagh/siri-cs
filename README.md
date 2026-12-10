@@ -151,4 +151,6 @@ ChromaDB, or the `/chat` and `/admin` endpoints. This frontend currently sends
 requests to the same origin, so a Pages deployment also needs a configurable
 backend URL and CORS restricted to the Pages origin. Host the backend separately
 on a Python-capable HTTPS service; the admin dashboard and CSV export must also
-be served by that backend. Never publish `.env` or API keys to GitHub.
+be served by that backend. The repository root redirects Pages visitors to the
+orb UI in `frontend/`, but chat still requires the separately hosted backend.
+Never publish `.env` or API keys to GitHub.
